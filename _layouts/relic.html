@@ -2,7 +2,7 @@
 layout: default
 ---
 <main>
-    <h2>{{ page.title }}</h2>
+    <h2{% if page.title_class %} class="{{ page.title_class | escape }}"{% endif %}>{{ page.title }}</h2>
     {% if page.subtitle %}
     <h3>{{ page.subtitle }}</h3>
     {% endif %}
@@ -13,7 +13,7 @@ layout: default
                 {% if page.inventory_image%}
                 <div>
                     <img src="{{ page.inventory_image | relative_url }}"
-                         alt="{{ page.title }}">
+                         alt="{{ page.inventory_alt | default: page.title | escape }}">
                 </div>
                 {% endif %}
                 {% if page.info%}
@@ -35,20 +35,20 @@ layout: default
             {% for image in page.side_images %}
             <div>
                 <img src="{{ image.src | relative_url }}"
-                     alt="{{ image.caption }}">
-                <p>{{ image.caption }}</p>
+                     alt="{{ image.caption | default: page.title | markdownify | strip_html | strip | escape }}">
+                {% include caption.html text=image.caption %}
             </div>
             {% endfor %}
         </div>
     </div>
    {% if page.gallery and page.gallery.size > 0 %}
     <h3>Image Gallery</h3>
-    <div id="imageGallery">
+    <div class="imageGallery">
         {% for image in page.gallery %}
         <div>
             {% unless image.type %}
                 <img src="{{ image.src | relative_url }}"
-                     alt="{{ image.caption }}">
+                     alt="{{ image.caption | default: page.title | markdownify | strip_html | strip | escape }}">
             {% else %}
                 {% case image.type %}
                     {% when "audio" %}
@@ -58,7 +58,7 @@ layout: default
                         </audio>
                 {% endcase %}
             {% endunless %}
-            <p>{{ image.caption }}</p>
+            {% include caption.html text=image.caption %}
         </div>
         {% endfor %}
     </div>

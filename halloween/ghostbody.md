@@ -10,7 +10,7 @@ info:
 - label: Slot
   value: Accessory
 - label: Particle Effects
-  value: 'True'
+  value: 'Yes'
 - label: Sound Effects
   value: 'None'
 side_images:

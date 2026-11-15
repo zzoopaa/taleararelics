@@ -4,12 +4,12 @@ title: Sunken Warrior Set
 description: Sunken Warrior Set relic from Taleara, including Sunken Warrior Helm, Sunken Warrior Chestplate, Sunken Warrior Legs
 permalink: /sunkenwarriorset/
 favicon: /images/icons/sunkenhat.png
-inventory_image: /images/sunkenwarrior/sunkenset.webp
+inventory_image: /images/relics/ingame/sunkenset.webp
 info:
 - label: Slot
   value: Head, Chest, Legs
 - label: Unique Colors
-  value: Warrior Greeen
+  value: Warrior Green
 - label: Particle Effects
   value: 'None'
 - label: Sound Effects
@@ -17,24 +17,24 @@ info:
 - label: Owner
   value: None
 side_images:
-- src: /images/sunkenwarrior/sunkenhelminv.webp
+- src: /images/relics/inv/sunkenhelminv.webp
   caption: Sunken Warrior Helm
-- src: /images/sunkenwarrior/sunkenarmorinv.webp
+- src: /images/relics/inv/sunkenarmorinv.webp
   caption: Sunken Warrior Armor
-- src: /images/sunkenwarrior/sunkenleggingsinv.webp
+- src: /images/relics/inv/sunkenleggingsinv.webp
   caption: Sunken Warrior Leggings
 gallery:
-- src: /images/sunkenwarrior/sunkenback.webp
+- src: /images/relics/ingame/sunkenback.webp
   caption: Viewed from the back
-- src: /images/sunkenwarrior/sunkenblue.webp
+- src: /images/relics/ingame/sunkenblue.webp
   caption: Colored blue
-- src: /images/sunkenwarrior/sunkenred.webp
+- src: /images/relics/ingame/sunkenred.webp
   caption: Colored red
-- src: /images/sunkenwarrior/sunkenhelm.webp
+- src: /images/relics/ingame/sunkenhelm.webp
   caption: The helmet by itself
-- src: /images/sunkenwarrior/sunkenchest.webp
+- src: /images/relics/ingame/sunkenchest.webp
   caption: The chestplate by itself
-- src: /images/sunkenwarrior/sunkenlegs.webp
+- src: /images/relics/ingame/sunkenlegs.webp
   caption: The leggings by themselves
 ---
 
@@ -48,4 +48,4 @@ The Sunken Warrior Set is a relic armor set that consists of the Sunken Warrior 
 
 ### Inspiration
 
-The Sunken Warrior Set was inspired by corresponding [Sunken Warrior Set from Arcane Odyssey](https://roblox-arcane-odyssey.fandom.com/wiki/Sunken_Warrior_Set).
+The Sunken Warrior Set was inspired by the corresponding [Sunken Warrior Set from Arcane Odyssey](https://roblox-arcane-odyssey.fandom.com/wiki/Sunken_Warrior_Set).

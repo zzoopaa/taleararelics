@@ -4,7 +4,7 @@ title: Ace's Deck
 description: Ace's Deck relic from Taleara
 permalink: /acesdeck/
 favicon: /images/icons/deck.png
-inventory_image: /images/deck/acesdeckinv.webp
+inventory_image: /images/relics/inv/acesdeckinv.webp
 info:
 - label: Slot
   value: Accessory
@@ -17,16 +17,16 @@ info:
 - label: Owner
   value: Acestar10
 side_images:
-- src: /images/deck/acesdeckallcardfaces.webp
+- src: /images/relics/ingame/acesdeckallcardfaces.webp
   caption: A player wearing Ace's Deck
-- src: /images/deck/deck2.webp
+- src: /images/relics/ingame/deck2.webp
   caption: Ace's Deck from another angle
 gallery:
-- src: /images/deck/acesdeckblue.webp
+- src: /images/relics/ingame/acesdeckblue.webp
   caption: Colored Blue
-- src: /images/deck/acesdeckyellow.webp
+- src: /images/relics/ingame/acesdeckyellow.webp
   caption: Colored Yellow
-- src: /images/deck/deck1.webp
+- src: /images/relics/ingame/deck1.webp
   caption: Another angle
 ---
 

@@ -4,7 +4,7 @@ title: "Relic Extract"
 description: "Relic Extract item from Taleara"
 permalink: /relicextract/
 favicon: /images/icons/relicextract.png
-inventory_image: /images/relicextract/extractinv.webp
+inventory_image: /images/relics/inv/extractinv.webp
 
 info:
   - label: "Type"
@@ -15,13 +15,13 @@ info:
     value: '<span class="recolorable">Super Relic</span>'
 
 side_images:
-  - src: /images/relicextract/extractcoloredarmor.webp
+  - src: /images/relics/ingame/extractcoloredarmor.webp
     caption: A Blackbone Chestplate with the super relic color
-  - src: /images/relicextract/blackbonesuper.gif
+  - src: /images/relics/ingame/blackbonesuper.gif
     caption: A GIF of a Blackbone armor set colored with Relic Extract
 
 gallery:
-  - src: /images/relicextract/extractrowan.webp
+  - src: /images/relics/ingame/extractrowan.webp
     caption: The menu at Rowan the Painter for coloring an item with Relic Extract
 ---
 

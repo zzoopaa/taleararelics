@@ -4,35 +4,35 @@ title: Bojji
 description: Bojji relic from Taleara
 permalink: /bojji/
 favicon: /images/icons/bojji.png
-inventory_image: /images/bojji/bojjiinvnew.webp
+inventory_image: /images/relics/inv/bojjiinvnew.webp
 info:
 - label: Slot
   value: Accessory
 - label: Unique Colors
   value: Bojji's Green
-- label: Sound Effects
+- label: Particle Effects
   value: 'None'
 - label: Sound Effects
   value: 'Yes'
 - label: Owner
   value: TheRisingTides / Tid
 side_images:
-- src: /images/bojji/bojji1.webp
+- src: /images/relics/ingame/bojji1.webp
   caption: Bojji sitting on the player's shoulder
-- src: /images/bojji/bojji2.webp
+- src: /images/relics/ingame/bojji2.webp
   caption: Front view of Bojji
 gallery:
-- src: /images/bojji/bojjireallife.webp
+- src: /images/relics/ingame/bojjireallife.webp
   caption: The real Bojji
-- src: /images/bojji/bojji3.webp
+- src: /images/relics/ingame/bojji3.webp
   caption: Bojji from the back
-- src: /images/bojji/bojji5.webp
+- src: /images/relics/ingame/bojji5.webp
   caption: Bojji flying
-- src: /images/bojji/bojji6.webp
+- src: /images/relics/ingame/bojji6.webp
   caption: Bojji following the player
-- src: /images/bojji/bojji7.webp
+- src: /images/relics/ingame/bojji7.webp
   caption: Another angle of Bojji flying
-- src: /images/bojji/bojji8.webp
+- src: /images/relics/ingame/bojji8.webp
   caption: Bojji flying from above
 - src: /images/icons/bojji.png
   caption: The old icon, before Bojji was made recolorable
@@ -42,7 +42,7 @@ gallery:
 
 In-game description: best bird
 
-Bojji appears to be a bird, specifically a [Green-Cheeked Parakeet](https://en.wikipedia.org/wiki/Green-cheeked_parakeet) (or Green-Cheeked Conure) with a semi-turqoise mutation. Bojji will sit on the player's left shoulder while idle. When the player moves, Bojji will spread his wings and fly to follow the player around. Bojji will periodically make chirping noises, making it one of the few relics to have sound effects, the others being [Tusk](tusk/) and [Zoopa's Harp](zoopasharp/). Bojji is recolorable and has one unique color, Bojji's Green. Bojji's recoloreable aspect is unique in the fact that it forms a new gradient when recolored rather than changing a single static color.
+Bojji appears to be a bird, specifically a [Green-Cheeked Parakeet](https://en.wikipedia.org/wiki/Green-cheeked_parakeet) (or Green-Cheeked Conure) with a semi-turquoise mutation. Bojji will sit on the player's left shoulder while idle. When the player moves, Bojji will spread his wings and fly to follow the player around. Bojji will periodically make chirping noises, making it one of the few relics to have sound effects, including [Tusk]({{ '/tusk/' | relative_url }}) and [Zoopa's Harp]({{ '/zoopasharp/' | relative_url }}). Bojji is recolorable and has one unique color, Bojji's Green. Bojji's recolorable aspect is unique in the fact that it forms a new gradient when recolored rather than changing a single static color.
 
 <br>
 

@@ -4,7 +4,7 @@ title: Kaylie's Halo
 description: Kaylie's Halo relic from Taleara
 permalink: /kaylieshalo/
 favicon: /images/icons/halo.png
-inventory_image: /images/halo/haloinv.webp
+inventory_image: /images/relics/inv/haloinv.webp
 info:
 - label: Slot
   value: Accessory
@@ -17,16 +17,16 @@ info:
 - label: Owner
   value: KaylieSpark
 side_images:
-- src: /images/halo/halo1.webp
+- src: /images/relics/ingame/halo1.webp
   caption: A player wearing Kaylie's Halo
-- src: /images/halo/halo2.webp
+- src: /images/relics/ingame/halo2.webp
   caption: Kaylie's Halo viewed from the back
 gallery:
-- src: /images/halo/haloarcaneblue.webp
+- src: /images/relics/ingame/haloarcaneblue.webp
   caption: Kaylie's Halo in its other unique color, Arcane Blue
-- src: /images/halo/halogold.webp
+- src: /images/relics/ingame/halogold.webp
   caption: Colored gold
-- src: /images/halo/halowhite.webp
+- src: /images/relics/ingame/halowhite.webp
   caption: Colored white
 ---
 

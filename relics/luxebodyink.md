@@ -4,7 +4,7 @@ title: Luxe Body Ink
 description: Luxe Body Ink relic from Taleara
 permalink: /luxebodyink/
 favicon: /images/icons/luxeink.png
-inventory_image: /images/luxe/luxeinventory.webp
+inventory_image: /images/relics/inv/luxeinventory.webp
 info:
 - label: Slot
   value: Accessory
@@ -17,16 +17,16 @@ info:
 - label: Owner
   value: None
 side_images:
-- src: /images/luxe/luxe1.webp
-  caption: Luxe Body Paint from the front
-- src: /images/luxe/luxe2.webp
+- src: /images/relics/ingame/luxe1.webp
+  caption: Luxe Body Ink from the front
+- src: /images/relics/ingame/luxe2.webp
   caption: Viewed from the back
 gallery:
-- src: /images/luxe/chambervalorant.webp
+- src: /images/relics/ingame/chambervalorant.webp
   caption: Chamber from Valorant
-- src: /images/luxe/luxeblue.webp
+- src: /images/relics/ingame/luxeblue.webp
   caption: Colored blue
-- src: /images/luxe/luxered.webp
+- src: /images/relics/ingame/luxered.webp
   caption: Colored red
 ---
 
@@ -34,7 +34,7 @@ gallery:
 
 In-game description: You got a name?
 
-Luxe Body Ink are a set of markings that appears on the player's body. They are geometrical stripes that cover the player's skin. Luxe Body Ink has one unique color, Luxe Gold, and can be recolored.
+Luxe Body Ink is a set of markings that appear on the player's body. They are geometrical stripes that cover the player's skin. Luxe Body Ink has one unique color, Luxe Gold, and can be recolored.
 
 <br>
 

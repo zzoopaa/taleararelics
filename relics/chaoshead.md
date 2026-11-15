@@ -4,12 +4,12 @@ title: Chaos Head
 description: Chaos Head relic from Taleara
 permalink: /chaoshead/
 favicon: /images/icons/chaoshead.png
-inventory_image: /images/chaoshead/chaosheadinvnew.webp
+inventory_image: /images/relics/inv/chaosheadinvnew.webp
 info:
 - label: Slot
   value: Head
 - label: Unique Colors
-  value: None
+  value: Chaos Orange
 - label: Particle Effects
   value: 'Yes'
 - label: Sound Effects
@@ -17,12 +17,12 @@ info:
 - label: Owner
   value: SIMIBUS
 side_images:
-- src: /images/chaoshead/chaoshead1.webp
+- src: /images/relics/ingame/chaoshead1.webp
   caption: A player with the Chaos Head equipped
-- src: /images/chaoshead/chaoshead2.webp
+- src: /images/relics/ingame/chaoshead2.webp
   caption: The Chaos Head from a different angle
 gallery:
-- src: /images/chaoshead/chaosheadeldenring.webp
+- src: /images/relics/ingame/chaosheadeldenring.webp
   caption: The Lord of Frenzied Flame as seen in Elden Ring
 - src: /images/icons/chaosheadnewicon.png
   caption: The new icon for the Chaos Head; the old one is kept on the main page because it looks better, while the new one looks like Chester the Cheetah's anus

@@ -35,3 +35,7 @@ In-game descriptions:
 **Ghost Costume Hood**: You're totally a ghost, right?
 
 **Ghost Costume**: You're totally a ghost.
+
+### Inspiration
+
+The torso piece of the Ghost Costume Set was originally going to have a simpler design without the extra layers. Tid kept the layers because they made the costume look a little like the outfit worn by [Reggie Star](https://jujutsu-kaisen.fandom.com/wiki/Reggie_Star) from Jujutsu Kaisen.

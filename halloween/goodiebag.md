@@ -21,3 +21,7 @@ side_images:
 In-game description: Contains 1 of 18 cosmetics. Theme: Ghost.
 
 Each Goodie Bag (2026) contains one of 18 ghost-themed cosmetics. They can be crafted for 8 Halloween Flux each at the event crafting station on Lady Hill.
+
+### Inspiration
+
+The idea of using Goodie Bags as the item players open during Taleara’s Halloween event came from [Terraria’s Goodie Bags](https://terraria.wiki.gg/wiki/Goodie_Bag), which also contain Halloween items. Tid had used the same idea before in Arcane Legacy, where the item was called the [Goodie Pouch](https://arcane-legacy-roblox.fandom.com/wiki/Goodie_Pouch).

@@ -4,31 +4,31 @@ title: Gardener's Veil
 description: Gardener's Veil relic from Taleara
 permalink: /gardenersveil/
 favicon: /images/icons/gardenersveil.png
-inventory_image: /images/gardenersveil/gardenersveilinv.webp
+inventory_image: /images/relics/inv/gardenersveilinv.webp
 info:
 - label: Slot
   value: Accessory
 - label: Unique Colors
   value: None
-- label: Sound Effects
-  value: 'None'
+- label: Particle Effects
+  value: 'Yes'
 - label: Sound Effects
   value: 'Yes'
 - label: Owner
   value: Syahnce
 side_images:
-- src: /images/gardenersveil/flowerswhitefront.webp
-  caption: The Gardener's Veil in it's default color, white
-- src: /images/gardenersveil/flowerswhiteback.webp
+- src: /images/relics/ingame/flowerswhitefront.webp
+  caption: The Gardener's Veil in its default color, white
+- src: /images/relics/ingame/flowerswhiteback.webp
   caption: Viewed from the back
 gallery:
-- src: /images/gardenersveil/flowersred.webp
+- src: /images/relics/ingame/flowersred.webp
   caption: Colored red
-- src: /images/gardenersveil/flowersblue.webp
+- src: /images/relics/ingame/flowersblue.webp
   caption: Colored blue
-- src: /images/gardenersveil/flowerspink.webp
+- src: /images/relics/ingame/flowerspink.webp
   caption: Colored pink
-- src: /images/gardenersveil/BasilFloweraurainspiration.webp
+- src: /images/relics/ingame/BasilFloweraurainspiration.webp
   caption: Basil from OMORI, seen wearing a crown of flowers
 ---
 

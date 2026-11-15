@@ -1,3 +1,26 @@
+.halloween-notice {
+    display: block;
+    padding: 0.85em 1em;
+    border: 5px solid #ffbd75;
+    border-left-width: 4px;
+    border-radius: 4px;
+    background-color: #301c27;
+    color: #fff4e8;
+    line-height: 1.5;
+    opacity: 0.9;
+}
+
+.halloween-notice span {
+    display: block;
+    color: #ffbd75;
+    text-decoration: underline;
+}
+
+.halloween-notice:hover,
+.halloween-notice:focus-visible {
+    background-color: #482b3b;
+}
+
 #centeredrow {
     display: flex;
     flex-direction: row;

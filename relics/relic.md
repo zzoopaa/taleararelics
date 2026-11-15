@@ -5,7 +5,7 @@ title: "Relic Name"
 description: "Relic Name from Taleara"
 permalink: /relicname/
 
-inventory_image: /images/relicname/inventory.webp
+inventory_image: /images/relics/inv/relicnameinv.webp
 
 info:
   - label: Slot
@@ -22,15 +22,15 @@ info:
     value: Owner Name
 
 side_images:
-  - src: /images/relicname/image1.webp
+  - src: /images/relics/ingame/image1.webp
     caption: Image description
-  - src: /images/relicname/image2.webp
+  - src: /images/relics/ingame/image2.webp
     caption: Image description
 
 gallery:
-  - src: /images/relicname/gallery1.webp
+  - src: /images/relics/ingame/gallery1.webp
     caption: Image description
-  - src: /images/relicname/gallery2.webp
+  - src: /images/relics/ingame/gallery2.webp
     caption: Image description
 ---
 

@@ -4,7 +4,7 @@ title: Magic Wisp in a Bottle
 description: Magic Wisp in a Bottle legendary from Taleara
 permalink: /magicwisp/
 favicon: /images/icons/magicwisp.png
-inventory_image: /images/wisp/wispinv.webp
+inventory_image: /images/relics/inv/wispinv.webp
 info:
 - label: Slot
   value: Accessory
@@ -15,18 +15,18 @@ info:
 - label: Sound Effects
   value: 'Yes'
 side_images:
-- src: /images/wisp/wisp1.webp
+- src: /images/relics/ingame/wisp1.webp
   caption: The wisp resting on a player's shoulder
-- src: /images/wisp/wisp2.webp
+- src: /images/relics/ingame/wisp2.webp
   caption: Viewed from the side
 gallery:
-- src: /images/wisp/wispclose.webp
+- src: /images/relics/ingame/wispclose.webp
   caption: A close-up view of the wisp
-- src: /images/wisp/wispflying.webp
+- src: /images/relics/ingame/wispflying.webp
   caption: The wisp flying to the player
-- src: /images/wisp/wispred.webp
+- src: /images/relics/ingame/wispred.webp
   caption: Colored red
-- src: /images/wisp/wispgreen.webp
+- src: /images/relics/ingame/wispgreen.webp
   caption: Colored green
 subtitle: (Not actually a relic)
 ---
@@ -35,7 +35,7 @@ subtitle: (Not actually a relic)
 
 In-game description: Unsure of what it is, you have a strong feeling it is related to you.<br>Reward for playing the game before or during request-to-join early access.
 
-The Magic Wisp In A Bottle appears to be a small, fairy-like creature that glows and emits particle effects. It follows the player around and land on the shoulder when idle. It also has animated eyes that can blink. The wisp is one of the most animated cosmetics in the game.<br>Despite what many players think, the Magic Wisp in a Bottle is NOT a relic; rather, it has the legendary rarity.
+The Magic Wisp In A Bottle appears to be a small, fairy-like creature that glows and emits particle effects. It follows the player around and lands on the shoulder when idle. It also has animated eyes that can blink. The wisp is one of the most animated cosmetics in the game.<br>Despite what many players think, the Magic Wisp in a Bottle is NOT a relic; rather, it has the legendary rarity.
 
 <br>
 

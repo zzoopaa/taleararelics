@@ -30,3 +30,7 @@ gallery:
 ### Appearance & Effects
 
 In-game description: Certainly a good dog.
+
+### Inspiration
+
+Duh The Ghost Dog was inspired by [Bats the Ghost Dog](https://marvel.fandom.com/wiki/Bats_(Earth-616)) from Marvel Comics. Bats was a basset hound who befriended Doctor Strange and stayed with him as a ghost after he died.

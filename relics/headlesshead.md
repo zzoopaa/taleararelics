@@ -4,7 +4,7 @@ title: Headless Head
 description: Headless Head relic from Taleara
 permalink: /headlesshead/
 favicon: /images/icons/headless.png
-inventory_image: /images/headless/headlessheadinv.webp
+inventory_image: /images/relics/inv/headlessheadinv.webp
 info:
 - label: Slot
   value: Accessory
@@ -17,24 +17,24 @@ info:
 - label: Owner
   value: None
 side_images:
-- src: /images/headless/headlessfront.webp
+- src: /images/relics/ingame/headlessfront.webp
   caption: Headless Head viewed from the front, with the eyes visible
-- src: /images/headless/headlessback.webp
+- src: /images/relics/ingame/headlessback.webp
   caption: Headless Head viewed from the back
 gallery:
-- src: /images/headless/headlesshelm.webp
+- src: /images/relics/ingame/headlesshelm.webp
   caption: Headless Head worn with a normal helmet
-- src: /images/headless/headlesshalo.webp
-  caption: Headless Head worn with <a href="./kaylieshalo">Kaylie's Halo</a>
-- src: /images/headless/headlesswheel.webp
-  caption: Headless Head worn with the <a href="./adaptationwheel">Adaptation Wheel</a>
+- src: /images/relics/ingame/headlesshalo.webp
+  caption: Headless Head worn with Kaylie's Halo
+- src: /images/relics/ingame/headlesswheel.webp
+  caption: Headless Head worn with the Adaptation Wheel
 ---
 
 ### Appearance & Effects
 
 In-game description: Where are your BRAINS??
 
-The Headless Head is an accessory that removes the head from player's character. It has no other effects or traits otherwise. It is an accessory so it can be layered with other head equipments. The Headless Head is one of the only two relics in the game that is not recolorable the other being [Tusk](./tusk/). Despite the fact that it is completely invisible, it still has a [Super Relic](./superrelic/) variant.
+The Headless Head is an accessory that removes the head from the player's character. It has no other effects or traits otherwise. It is an accessory so it can be layered with other head equipment. The Headless Head is one of the only two relics in the game that is not recolorable, the other being [Tusk]({{ '/tusk/' | relative_url }}). Despite the fact that it is completely invisible, it still has a [Super Relic]({{ '/superrelic/' | relative_url }}) variant.
 
 <br>
 

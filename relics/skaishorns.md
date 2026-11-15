@@ -4,7 +4,7 @@ title: Skai's Horns
 description: Skai's Horns relic from Taleara
 permalink: /skaishorns/
 favicon: /images/icons/horns.png
-inventory_image: /images/horns/hornsinv.webp
+inventory_image: /images/relics/inv/hornsinv.webp
 info:
 - label: Slot
   value: Accessory
@@ -17,16 +17,16 @@ info:
 - label: Owner
   value: k_ameai / Skai
 side_images:
-- src: /images/horns/horns1.webp
+- src: /images/relics/ingame/horns1.webp
   caption: Skai's Horns viewed from the front
-- src: /images/horns/horns2.webp
+- src: /images/relics/ingame/horns2.webp
   caption: Viewed from the top
 gallery:
-- src: /images/horns/horns3.webp
+- src: /images/relics/ingame/horns3.webp
   caption: The horns from the back
-- src: /images/horns/horns4.webp
+- src: /images/relics/ingame/horns4.webp
   caption: The horns from another angle
-- src: /images/horns/horns5.webp
+- src: /images/relics/ingame/horns5.webp
   caption: An older picture of Skai's Horns
 ---
 

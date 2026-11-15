@@ -4,7 +4,7 @@ title: Nebula
 description: Nebula relic from Taleara
 permalink: /nebula/
 favicon: /images/icons/nebula.png
-inventory_image: /images/nebula/nebulainv.webp
+inventory_image: /images/relics/inv/nebulainv.webp
 info:
 - label: Slot
   value: Accessory
@@ -17,16 +17,16 @@ info:
 - label: Owner
   value: None
 side_images:
-- src: /images/nebula/nebula1.webp
+- src: /images/relics/ingame/nebula1.webp
   caption: One angle of a player with the Nebula aura equipped
-- src: /images/nebula/nebula2.webp
+- src: /images/relics/ingame/nebula2.webp
   caption: Another angle of the Nebula
 gallery:
-- src: /images/nebula/nebulafart.webp
+- src: /images/relics/ingame/nebulafart.webp
   caption: Colored lime, or the FART CLOUD
-- src: /images/nebula/nebulared.webp
+- src: /images/relics/ingame/nebulared.webp
   caption: Colored red
-- src: /images/nebula/nebulayellow.webp
+- src: /images/relics/ingame/nebulayellow.webp
   caption: Colored yellow
 ---
 

@@ -10,7 +10,7 @@ info:
 - label: Slot
   value: Accessory
 - label: Particle Effects
-  value: 'None'
+  value: 'Yes'
 - label: Sound Effects
   value: 'None'
 side_images:
@@ -26,3 +26,7 @@ gallery:
 ### Appearance & Effects
 
 In-game description: The hands of the damned are trying to escape your body.
+
+### Inspiration
+
+The Ghost Hands reuse the particle effect from the Dead Scepter’s signature.

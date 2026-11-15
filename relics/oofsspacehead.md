@@ -4,7 +4,7 @@ title: Oof's Space Head
 description: Oof's Space Head relic from Taleara
 permalink: /oofsspacehead/
 favicon: /images/icons/oofsspacebubblenewicon.png
-inventory_image: /images/spacehead/oofspaceheadinvnew.webp
+inventory_image: /images/relics/inv/oofspaceheadinvnew.webp
 info:
 - label: Slot
   value: Accessory
@@ -17,16 +17,16 @@ info:
 - label: Owner
   value: OofBubble
 side_images:
-- src: /images/spacehead/spacehead1.webp
+- src: /images/relics/ingame/spacehead1.webp
   caption: Oof's Space Head viewed from above, where the disk is visible
-- src: /images/spacehead/spacehead2.webp
+- src: /images/relics/ingame/spacehead2.webp
   caption: The space head viewed from straight on, where the disk is not visible
 gallery:
-- src: /images/spacehead/blackholereal.webp
+- src: /images/relics/ingame/blackholereal.webp
   caption: A real black hole for comparison - The accretion disk in this picture is similar to the disk on Oof's Space Head
-- src: /images/spacehead/spaceheadhelm.webp
-  caption: Oof's Space Head worn with the <a href="./celestialchampionset">Celestial Champion Helmet</a>
-- src: /images/spacehead/spaceheadhelm2.webp
+- src: /images/relics/ingame/spaceheadhelm.webp
+  caption: Oof's Space Head worn with the [Celestial Champion Helmet](/celestialchampionset/)
+- src: /images/relics/ingame/spaceheadhelm2.webp
   caption: Another angle of Oof's Space Head with the Celestial Champion Helmet
 - src: /images/icons/spacehalo.png
   caption: The old icon for Oof's Space Head, before it was made recolorable

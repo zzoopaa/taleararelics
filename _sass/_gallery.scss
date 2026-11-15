@@ -1,13 +1,13 @@
-#imageGallery {
+.imageGallery {
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
 }
-#imageGallery img {
+.imageGallery img {
     max-height: 100%;
     max-width: 100%;
     justify-self: center;
 }
-#imageGallery > div {
+.imageGallery > div {
     margin: 0.25em;
 }
 audio {

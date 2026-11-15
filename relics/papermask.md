@@ -17,9 +17,9 @@ info:
 - label: Owner
   value: Solar
 side_images:
-- src: /images/papermask/papermask1.webp
+- src: /images/relics/ingame/papermask1.webp
   caption: A player wearing the Paper Mask
-- src: /images/papermask/papermask2.webp
+- src: /images/relics/ingame/papermask2.webp
   caption: A floating model of the Paper Mask
 ---
 
@@ -27,7 +27,7 @@ side_images:
 
 In-game description: No one will know who you are now
 
-The Paper Mask was a relic that was removed from the upon request from its original owner, Solar. It was replaced with [Solar's System](./solarssystem/). The Paper Mask looked like a piece of lined notebook paper with a simple smiley face drawn on top, which would cover the player's face.
+The Paper Mask was a relic that was removed from the game upon request from its original owner, Solar. It was replaced with [Solar's System]({{ '/solarssystem/' | relative_url }}). The Paper Mask looked like a piece of lined notebook paper with a simple smiley face drawn on top, which would cover the player's face.
 
 <br>
 

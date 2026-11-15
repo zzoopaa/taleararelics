@@ -4,7 +4,7 @@ title: Leg Fire Pipes
 description: Leg Fire Pipes relic from Taleara
 permalink: /legfirepipes/
 favicon: /images/icons/legfirepipes.png
-inventory_image: /images/legfirepipes/firepipesinv.webp
+inventory_image: /images/relics/inv/firepipesinv.webp
 info:
 - label: Slot
   value: Accessory
@@ -17,20 +17,20 @@ info:
 - label: Owner
   value: None
 side_images:
-- src: /images/legfirepipes/firepipes1.webp
+- src: /images/relics/ingame/firepipes1.webp
   caption: ''
-- src: /images/legfirepipes/firepipes2.webp
+- src: /images/relics/ingame/firepipes2.webp
   caption: ''
 gallery:
-- src: /images/legfirepipes/firepipeblue.webp
+- src: /images/relics/ingame/firepipeblue.webp
   caption: A close up of the blue Leg Fire Pipes
-- src: /images/legfirepipes/firepipeorange.webp
+- src: /images/relics/ingame/firepipeorange.webp
   caption: Colored orange
-- src: /images/legfirepipes/firepipeorangetrail.webp
+- src: /images/relics/ingame/firepipeorangetrail.webp
   caption: The trail left behind when colored orange
-- src: /images/legfirepipes/firepipegreen.webp
+- src: /images/relics/ingame/firepipegreen.webp
   caption: Colored green
-- src: /images/legfirepipes/firepipegreentrail.webp
+- src: /images/relics/ingame/firepipegreentrail.webp
   caption: The trail left behind when colored green
 ---
 

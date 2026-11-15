@@ -6,5 +6,7 @@ permalink: pretty
 markdown: kramdown
 exclude:
   - README.md
+  - relics/relic.md
+  - scripts
   - Gemfile
   - Gemfile.lock
